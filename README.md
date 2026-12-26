@@ -265,10 +265,9 @@ Tests use fake exchanges/HTTP transports only; they never place live Binance ord
 
 ## CI/CD
 
-This public repository intentionally contains no GitHub Actions workflows or production deployment configuration. NsTut's CI/CD remains in private `UpperMoon0/NsTut-CICD`; infrastructure and deployment credentials stay outside this source tree.
+Keep production configuration and credentials outside the source tree.
 
 This project is not affiliated with or endorsed by Binance.
-
 
 ### Explicit buy-only IOC and acquired-asset Earn
 
